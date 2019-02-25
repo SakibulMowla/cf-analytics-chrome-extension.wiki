@@ -21,11 +21,10 @@
     git push origin feature-branch
 ```
 - Once you're done implementing the feature(/fix), 
-    - Go to your profile on `Github`
-    - Select the repository
+    - Go to your profile on `Github` and select the repository
     - Click `Pull request` tab
-    - Either `New pull request`and create a `Pull Request` from your fork's feature branch to organization's repo's master branch
-    - Or click `Compare and pull request` from suggestion and it'll create pull request suggest with appropriate configuration like above
+    - Either click `New pull request`and create a `Pull Request` from your fork's feature branch to organization's repo's master branch
+    - Or click `Compare and pull request` from suggestion and it'll create pull request suggest with appropriate configuration like above (this is doable from organization's repo as well)
 
 ![](https://github.com/SakibulMowla/cf-analytics-chrome-extension/blob/contribution-wiki/wiki-images/PR.JPG)
 
