@@ -1,4 +1,4 @@
-### Set up the repo
+## Set up the repo
 
 - Fork the repo to your profile
 
@@ -14,7 +14,8 @@
     upstream        https://github.com/next2solve/cf-analytics-chrome-extension.git (push)
 ```
 
-### Create Pull Request
+
+## Create Pull Request
 - Create a feature branch and push your changes to origin
 ```
     git push origin feature-branch
@@ -28,7 +29,8 @@
 
 ![](https://github.com/SakibulMowla/cf-analytics-chrome-extension/blob/contribution-wiki/wiki-images/PR.JPG)
 
-### Pull Request Format
+
+## Pull Request Format
 
 - Add some description explaining the changes if required
 - In case of UI change, add explanatory screenshot/gif
